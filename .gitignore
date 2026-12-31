@@ -1,0 +1,8 @@
+*
+!*/
+!*.py
+!*.md
+!LICENSE
+!.gitignore
+!production/stages/index.json
+!production/lab/landmarks/skyshot/positions.json
